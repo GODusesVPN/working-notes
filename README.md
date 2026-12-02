@@ -7,6 +7,7 @@ Frameworks I use to think about sovereignty, knowledge and understanding under A
 | [Relational Sovereignty](notes/relational-sovereignty.md) | Sovereignty is the practical ability to refuse, and infrastructure is a constitution of dependence. |
 | [AI-Mediated Knowing](notes/ai-mediated-knowing.md) | AI can hand you the product of understanding without the path that made it necessary. |
 | [Codex Scientiae](notes/codex-scientiae.md) | Organisational knowledge management that puts tacit knowing before repository thinking. |
+| [The Remainder at Dunhuang](notes/the-remainder-at-dunhuang.md) | A Greco-Buddhist retrocausal novella: the Pythagorean comma as the place where something else gets in. |
 
 ## Conventions
 
