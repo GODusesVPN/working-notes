@@ -1,6 +1,6 @@
 # VIII. The speculative neurophilosophy of temporal experience
 
-[Chapter 04 — The Machine That Never Waited](04-from-neural-chronodynamics-to-artificial-temporality.md) · [Previous: Part VII](04-07-waiting-as-a-philosophical-and-computational-problem.md)
+[Chapter 04 — The Machine That Never Waited](README.md) · [Previous: Part VII](04-07-waiting-as-a-philosophical-and-computational-problem.md)
 
 ## 25. From neural temporal discrimination to phenomenal duration
 

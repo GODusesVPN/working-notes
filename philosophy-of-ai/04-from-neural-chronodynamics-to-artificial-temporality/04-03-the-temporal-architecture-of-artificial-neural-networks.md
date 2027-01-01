@@ -1,6 +1,6 @@
 # III. The temporal architecture of artificial neural networks
 
-[Chapter 04 — From Neural Chronodynamics to Artificial Temporality](04-from-neural-chronodynamics-to-artificial-temporality.md) · [Previous: Part II](04-02-the-neurophysiology-of-time.md)
+[Chapter 04 — From Neural Chronodynamics to Artificial Temporality](README.md) · [Previous: Part II](04-02-the-neurophysiology-of-time.md)
 
 ## 10. The artificial neuron and the disappearance of duration
 

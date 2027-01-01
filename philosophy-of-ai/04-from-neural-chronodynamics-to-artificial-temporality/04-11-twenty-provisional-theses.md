@@ -1,6 +1,6 @@
 # XI. Twenty provisional theses
 
-[Chapter 04 — The Machine That Never Waited](04-from-neural-chronodynamics-to-artificial-temporality.md) · [Previous: Part X](04-10-a-synthetic-theory-of-artificial-temporality.md)
+[Chapter 04 — The Machine That Never Waited](README.md) · [Previous: Part X](04-10-a-synthetic-theory-of-artificial-temporality.md)
 
 These theses carry different burdens of proof. A counterexample can settle a question of logical implication. An experiment can distinguish mechanisms. Neither, on its own, tells us what it is like to wait. The vocabulary proposed here carries no claim of historical priority.
 

@@ -1,6 +1,6 @@
 # IX. Original speculative hypotheses
 
-[Chapter 04 — The Machine That Never Waited](04-from-neural-chronodynamics-to-artificial-temporality.md) · [Previous: Part VIII](04-08-the-speculative-neurophilosophy-of-temporal-experience.md)
+[Chapter 04 — The Machine That Never Waited](README.md) · [Previous: Part VIII](04-08-the-speculative-neurophilosophy-of-temporal-experience.md)
 
 ## 28. The hypothesis of epistemic temporal debt
 

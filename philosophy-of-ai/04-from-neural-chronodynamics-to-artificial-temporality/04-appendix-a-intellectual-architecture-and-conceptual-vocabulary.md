@@ -1,6 +1,6 @@
 # Appendix A. Intellectual architecture and conceptual vocabulary
 
-[Chapter 04 — The Machine That Never Waited](04-from-neural-chronodynamics-to-artificial-temporality.md) · [Conclusion](04-12-conclusion-the-machine-that-never-waited.md)
+[Chapter 04 — The Machine That Never Waited](README.md) · [Conclusion](04-12-conclusion-the-machine-that-never-waited.md)
 
 ## How to read the vocabulary
 

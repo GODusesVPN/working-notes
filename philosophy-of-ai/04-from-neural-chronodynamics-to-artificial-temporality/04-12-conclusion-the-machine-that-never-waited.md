@@ -1,6 +1,6 @@
 # XII. Conclusion — The Machine That Never Waited
 
-[Chapter 04 — The Machine That Never Waited](04-from-neural-chronodynamics-to-artificial-temporality.md) · [Previous: Part XI](04-11-twenty-provisional-theses.md)
+[Chapter 04 — The Machine That Never Waited](README.md) · [Previous: Part XI](04-11-twenty-provisional-theses.md)
 
 A machine may know everything about the passage of time without anything ever having passed for it.
 

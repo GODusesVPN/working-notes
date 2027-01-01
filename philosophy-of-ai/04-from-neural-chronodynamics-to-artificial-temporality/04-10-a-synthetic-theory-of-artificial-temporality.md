@@ -1,6 +1,6 @@
 # X. A synthetic theory of artificial temporality
 
-[Chapter 04 — The Machine That Never Waited](04-from-neural-chronodynamics-to-artificial-temporality.md) · [Previous: Part IX](04-09-original-speculative-hypotheses.md)
+[Chapter 04 — The Machine That Never Waited](README.md) · [Previous: Part IX](04-09-original-speculative-hypotheses.md)
 
 ## 31. The multidimensional architecture of temporality
 

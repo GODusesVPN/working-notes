@@ -1,6 +1,6 @@
 # Appendix B. The hypothesis of the disappearing possibility
 
-[Chapter 04 — The Machine That Never Waited](04-from-neural-chronodynamics-to-artificial-temporality.md) · [Appendix A — Conceptual vocabulary](04-appendix-a-intellectual-architecture-and-conceptual-vocabulary.md)
+[Chapter 04 — The Machine That Never Waited](README.md) · [Appendix A — Conceptual vocabulary](04-appendix-a-intellectual-architecture-and-conceptual-vocabulary.md)
 
 ## 1. The fundamental intuition
 

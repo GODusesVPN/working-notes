@@ -1,6 +1,6 @@
 # IV. The comparative anatomy of biological and artificial time
 
-[Chapter 04 — The Machine That Never Waited](04-from-neural-chronodynamics-to-artificial-temporality.md) · [Previous: Part III](04-03-the-temporal-architecture-of-artificial-neural-networks.md)
+[Chapter 04 — The Machine That Never Waited](README.md) · [Previous: Part III](04-03-the-temporal-architecture-of-artificial-neural-networks.md)
 
 ## 15. What happens between two events?
 

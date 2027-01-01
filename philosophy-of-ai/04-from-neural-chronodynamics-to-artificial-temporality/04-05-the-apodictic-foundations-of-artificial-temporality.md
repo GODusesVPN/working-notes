@@ -1,6 +1,6 @@
 # V. The apodictic foundations of artificial temporality
 
-[Chapter 04 — The Machine That Never Waited](04-from-neural-chronodynamics-to-artificial-temporality.md) · [Previous: Part IV](04-04-the-comparative-anatomy-of-biological-and-artificial-time.md)
+[Chapter 04 — The Machine That Never Waited](README.md) · [Previous: Part IV](04-04-the-comparative-anatomy-of-biological-and-artificial-time.md)
 
 ## 17. The logical independence of representation and temporal participation
 

@@ -1,6 +1,6 @@
 # VI. The hypothesis of temporal non-interchangeability
 
-[Chapter 04 — The Machine That Never Waited](04-from-neural-chronodynamics-to-artificial-temporality.md) · [Previous: Part V](04-05-the-apodictic-foundations-of-artificial-temporality.md)
+[Chapter 04 — The Machine That Never Waited](README.md) · [Previous: Part V](04-05-the-apodictic-foundations-of-artificial-temporality.md)
 
 ## 20. Computational equivalence and temporal equivalence
 

@@ -1,6 +1,6 @@
 # II. The neurophysiology of time
 
-[Chapter 04 — From Neural Chronodynamics to Artificial Temporality](04-from-neural-chronodynamics-to-artificial-temporality.md) · [Previous: Part I](04-01-the-demarcation-problem-of-temporality.md)
+[Chapter 04 — From Neural Chronodynamics to Artificial Temporality](README.md) · [Previous: Part I](04-01-the-demarcation-problem-of-temporality.md)
 
 ## 4. Where is time in the brain?
 

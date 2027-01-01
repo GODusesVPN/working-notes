@@ -10,6 +10,13 @@ Frameworks I use to think about sovereignty, knowledge and understanding under A
 | [The Remainder at Dunhuang](notes/the-remainder-at-dunhuang.md) | A Greco-Buddhist retrocausal novella: the Pythagorean comma as the place where something else gets in. |
 | [The Comma and the Catch-All](notes/the-comma-and-the-catch-all.md) | No system of tuning or belief closes perfectly; you choose where the remainder lives. |
 
+## Essays
+
+- [AI Is Humean, Not Human](ai-is-humean-not-human.md)
+- [Anthropic Noise](essays/anthropic-noise.md)
+- [The Turing Turn](essays/the-turing-turn.md)
+- [The Tribunal Without a Judge](essays/the-tribunal-without-a-judge.md)
+
 ## Toward a Philosophy of AI
 
 An evolving treatise in increments, from philosophy of technology outward: [philosophy-of-ai/](philosophy-of-ai/README.md).

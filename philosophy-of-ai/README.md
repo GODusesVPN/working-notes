@@ -31,8 +31,12 @@ The inquiry runs through four layers. Each layer inherits from a tradition and s
 |---|---|---|---|
 | 1 | [The Unread Proof](01-the-unread-proof.md) | AI proofs of the Riemann hypothesis, *abc* and others, December 2026 | II, IV |
 | 2 | [The Demarcation Problem of Triviality](02-the-demarcation-problem-of-triviality.md) | Asking a conversational assistant the same question twice: what would count as evidence of memory? | I, II, III, IV |
+| 2a | [The Observer of Non-Trivial Machines](02a-the-observer-of-non-trivial-machines.md) | Companion to Chapter 2 | II, III, IV |
+| 3 | [From Cybernetic Memory to Artificial Historicity](03-from-cybernetic-memory-to-artificial-historicity.md) | How a past becomes effective in a machine | II, IV |
+| 4 | [From Neural Chronodynamics to Artificial Temporality](04-from-neural-chronodynamics-to-artificial-temporality/README.md) | When the interval between events is itself consequential | I, III |
 
 ## Revision log
 
+- 2027-01-01: Chapters 2a, 3 and 4 added to the index. Chapter 4 moved into its own folder.
 - 2027-01-01: Chapter 2 added. Distinguishes historical dependency from unpredictability and asks how AI changes its observers.
 - 2026-12-21: Programme opened. Theses 1–3 and 5–7 carried over from earlier notes; thesis 4 added with Chapter 1.

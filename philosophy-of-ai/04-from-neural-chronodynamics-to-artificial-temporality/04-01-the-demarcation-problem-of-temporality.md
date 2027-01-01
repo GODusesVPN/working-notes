@@ -1,6 +1,6 @@
 # I. The demarcation problem of temporality
 
-[Chapter 04 — From Neural Chronodynamics to Artificial Temporality](04-from-neural-chronodynamics-to-artificial-temporality.md)
+[Chapter 04 — From Neural Chronodynamics to Artificial Temporality](README.md)
 
 ## 1. Everything exists in time. Not everything possesses time.
 

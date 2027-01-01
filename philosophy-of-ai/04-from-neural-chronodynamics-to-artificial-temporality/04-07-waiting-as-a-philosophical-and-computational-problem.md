@@ -1,6 +1,6 @@
 # VII. Waiting as a philosophical and computational problem
 
-[Chapter 04 — The Machine That Never Waited](04-from-neural-chronodynamics-to-artificial-temporality.md) · [Previous: Part VI](04-06-the-hypothesis-of-temporal-non-interchangeability.md)
+[Chapter 04 — The Machine That Never Waited](README.md) · [Previous: Part VI](04-06-the-hypothesis-of-temporal-non-interchangeability.md)
 
 ## 22. The difference between suspension and waiting
 
