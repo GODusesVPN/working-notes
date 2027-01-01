@@ -30,7 +30,9 @@ The inquiry runs through four layers. Each layer inherits from a tradition and s
 | # | Chapter | Occasion | Stratum |
 |---|---|---|---|
 | 1 | [The Unread Proof](01-the-unread-proof.md) | AI proofs of the Riemann hypothesis, *abc* and others, December 2026 | II, IV |
+| 2 | [The Demarcation Problem of Triviality](02-the-demarcation-problem-of-triviality.md) | Asking a conversational assistant the same question twice: what would count as evidence of memory? | I, II, III, IV |
 
 ## Revision log
 
+- 2027-01-01: Chapter 2 added. Distinguishes historical dependency from unpredictability and asks how AI changes its observers.
 - 2026-12-21: Programme opened. Theses 1–3 and 5–7 carried over from earlier notes; thesis 4 added with Chapter 1.
