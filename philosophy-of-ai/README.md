@@ -34,9 +34,11 @@ The inquiry runs through four layers. Each layer inherits from a tradition and s
 | 2a | [The Observer of Non-Trivial Machines](02a-the-observer-of-non-trivial-machines.md) | Companion to Chapter 2 | II, III, IV |
 | 3 | [From Cybernetic Memory to Artificial Historicity](03-from-cybernetic-memory-to-artificial-historicity.md) | How a past becomes effective in a machine | II, IV |
 | 4 | [From Neural Chronodynamics to Artificial Temporality](04-from-neural-chronodynamics-to-artificial-temporality/README.md) | When the interval between events is itself consequential | I, III |
+| 5 | [From Cybernetic Autonomy to Agentic Individuation](05-from-cybernetic-autonomy-to-agentic-individuation.md) | When the authority to correct a decision no longer coincides with the authority to determine its future consequences | I, III, IV |
 
 ## Revision log
 
+- 2027-01-02: Chapter 5 added. Distinguishes technical from agentic individuation and investigates how the powers of correction, generalisation, retention and withdrawal can become distributed across different participants.
 - 2027-01-01: Chapters 2a, 3 and 4 added to the index. Chapter 4 moved into its own folder.
 - 2027-01-01: Chapter 2 added. Distinguishes historical dependency from unpredictability and asks how AI changes its observers.
 - 2026-12-21: Programme opened. Theses 1–3 and 5–7 carried over from earlier notes; thesis 4 added with Chapter 1.
