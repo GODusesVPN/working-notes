@@ -312,7 +312,7 @@ The analogy becomes pertinent when the intelligence that ranks possible ends als
 
 Suppose a designer knows every answer its creation will give. Add, separately, that the designer causes every answer. Add, finally, that the designer has reserved the right to decide which answers will count.
 
-The first stipulation concerns knowledge, the second causal determination, the third jurisdiction. In the manuscript experiment, the engineer may exercise the third without possessing either of the others. A theory of artificial agency that treats these powers as interchangeable will locate the problem in the wrong place.
+The first stipulation concerns knowledge, the second causal determination, the third jurisdiction. In an organised inquiry, an engineer may exercise the third without possessing either of the others. A theory of artificial agency that treats these powers as interchangeable will locate the problem in the wrong place.
 
 Whitehead complicates any simple opposition between a divine ground and creative becoming. The ordering of pure potentialities in the primordial nature of God and the self-determination of an actual occasion have different roles in his account.[^whitehead] The existence of a ground does not by itself settle the scope of what it determines.
 
